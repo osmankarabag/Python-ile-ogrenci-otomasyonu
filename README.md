@@ -1,4 +1,4 @@
-# 🎓 Python ile Öğrenci Otomasyonu
+<p align="center"><img src="assets/banner.svg" alt="Python ile Öğrenci Otomasyonu" width="100%"></p>
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 
